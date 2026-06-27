@@ -1,9 +1,8 @@
 "use client";
 
-import { Search } from "lucide-react";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
+import { useCallback, useEffect, useState } from "react";
 
 const navLinks = [
   { name: "Home", href: "/" },
@@ -18,42 +17,21 @@ const NAVBAR_BG = "#533D32";
 
 function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState("");
   const [scrolled, setScrolled] = useState(false);
-  const searchInputRef = useRef<HTMLInputElement>(null);
   const pathname = usePathname();
-  const router = useRouter();
 
   const closeMenu = useCallback(() => {
     setIsMenuOpen(false);
   }, []);
 
-  const handleSearch = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (searchQuery.trim()) {
-      router.push(`/services?search=${encodeURIComponent(searchQuery.trim())}`);
-      setSearchQuery("");
-      setIsSearchOpen(false);
-      closeMenu();
-    }
-  };
-
-  useEffect(() => {
-    if (isSearchOpen && searchInputRef.current) {
-      searchInputRef.current.focus();
-    }
-  }, [isSearchOpen]);
-
   useEffect(() => {
     const handleEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        if (isMenuOpen) closeMenu();
-        if (isSearchOpen) setIsSearchOpen(false);
+      if (event.key === "Escape" && isMenuOpen) {
+        closeMenu();
       }
     };
 
-    if (isMenuOpen || isSearchOpen) {
+    if (isMenuOpen) {
       document.addEventListener("keydown", handleEscape);
       document.body.style.overflow = "hidden";
     } else {
@@ -64,7 +42,7 @@ function Navbar() {
       document.removeEventListener("keydown", handleEscape);
       document.body.style.overflow = "unset";
     };
-  }, [isMenuOpen, isSearchOpen, closeMenu]);
+  }, [isMenuOpen, closeMenu]);
 
   useEffect(() => {
     const onScroll = () => {
@@ -131,26 +109,10 @@ function Navbar() {
 
             {/* Mobile controls row */}
             <div className="absolute top-3 right-6 flex items-center gap-2">
-              {/* Search toggle */}
-              <button
-                type="button"
-                onClick={() => {
-                  setIsSearchOpen(!isSearchOpen);
-                  setIsMenuOpen(false);
-                }}
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full transition-colors hover:bg-white/10 focus:outline-none"
-                aria-label="Toggle search"
-              >
-                <Search className="h-4.5 w-4.5 text-white" />
-              </button>
-
               {/* Hamburger (mobile only) */}
               <button
                 type="button"
-                onClick={() => {
-                  setIsMenuOpen(!isMenuOpen);
-                  setIsSearchOpen(false);
-                }}
+                onClick={() => setIsMenuOpen(!isMenuOpen)}
                 className="relative inline-flex h-9 w-9 items-center justify-center rounded-full transition-colors hover:bg-white/10 focus:outline-none md:hidden"
                 aria-expanded={isMenuOpen}
                 aria-label={isMenuOpen ? "Close menu" : "Open menu"}
@@ -171,28 +133,6 @@ function Navbar() {
             </div>
           </div>
         </div>
-
-        {/* Inline search bar */}
-        {isSearchOpen && (
-          <div className="w-full" style={{ backgroundColor: NAVBAR_BG }}>
-            <div className="mx-auto max-w-7xl px-6 lg:px-8">
-              <form onSubmit={handleSearch} className="rounded-full px-4 py-2 bg-white/10">
-                <div className="relative">
-                  <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/60" />
-                  <input
-                    ref={searchInputRef}
-                    type="search"
-                    placeholder="Search for services..."
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                    className="h-9 w-full rounded-full bg-transparent pl-10 pr-4 text-sm text-white placeholder-white/60 outline-none"
-                    aria-label="Search services"
-                  />
-                </div>
-              </form>
-            </div>
-          </div>
-        )}
 
         {/* Mobile full-screen menu */}
         {isMenuOpen && (
