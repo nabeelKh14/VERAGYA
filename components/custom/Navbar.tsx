@@ -18,6 +18,7 @@ const NAVBAR_BG = "#533D32";
 function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [hoveredLink, setHoveredLink] = useState<string | null>(null);
   const pathname = usePathname();
 
   const closeMenu = useCallback(() => {
@@ -54,9 +55,11 @@ function Navbar() {
 
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/";
-    if (href.startsWith("/#")) return pathname === "/";
+    if (href.startsWith("/#")) return false;
     return pathname.startsWith(href);
   };
+
+  const showActive = (href: string) => isActive(href) || hoveredLink === href;
 
   return (
     <>
@@ -97,10 +100,12 @@ function Navbar() {
                   key={link.name}
                   href={link.href}
                   className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
-                    isActive(link.href)
+                    showActive(link.href)
                       ? "bg-white/20 text-white"
-                      : "text-white/80 hover:bg-white/10 hover:text-white"
+                      : "text-white/80"
                   }`}
+                  onMouseEnter={() => setHoveredLink(link.href)}
+                  onMouseLeave={() => setHoveredLink(null)}
                 >
                   {link.name}
                 </Link>

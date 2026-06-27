@@ -1,5 +1,6 @@
 import React from 'react';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, Instagram } from 'lucide-react';
+import ContactForm from '@/components/custom/ContactForm';
 
 export default function ContactPage() {
   return (
@@ -21,17 +22,25 @@ export default function ContactPage() {
           <p className="text-body text-muted-foreground">+91 95992 23568</p>
         </div>
 
-        {/* Address Card */}
+        {/* Instagram Card */}
         <div className="flex flex-col items-center justify-center p-6 bg-card rounded-xl shadow-sm border border-card-border">
-          <MapPin className="h-12 w-12 text-primary mb-4" />
-          <h2 className="text-h4 mb-2">Address</h2>
-          <p className="text-body text-muted-foreground">New Delhi, India</p>
+          <Instagram className="h-12 w-12 text-primary mb-4" />
+          <h2 className="text-h4 mb-2">Instagram</h2>
+          <a
+            href="https://instagram.com/veragyaofficial"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-body text-muted-foreground hover:text-primary transition-colors"
+          >
+            @veragyaofficial
+          </a>
         </div>
       </div>
 
-      {/* Optional: Add a contact form section here later */}
-      <div className="mt-16 text-center text-muted-foreground">
-        <p>We'd love to hear from you! Please reach out with any inquiries.</p>
+      {/* Contact Form */}
+      <div className="mt-16 max-w-lg mx-auto">
+        <h2 className="text-h3 text-center mb-8">Send us a message</h2>
+        <ContactForm />
       </div>
     </div>
   );
