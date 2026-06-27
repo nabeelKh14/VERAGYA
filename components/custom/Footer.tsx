@@ -86,14 +86,20 @@ function Footer() {
           <div className="sm:col-span-2 lg:col-span-1">
             <a
               href="/"
-              className="inline-block transition-opacity hover:opacity-70"
+              className="inline-flex items-center gap-3 transition-opacity hover:opacity-70"
               itemProp="name"
             >
               <img
-                src="/images/logo.png"
+                src="/images/logo.svg"
                 alt="Veragya"
                 className="h-10 w-auto brightness-0 invert"
               />
+              <span
+                className="text-xl font-bold tracking-tight text-white"
+                style={{ fontFamily: "var(--font-heading)", fontStyle: "italic" }}
+              >
+                Veragya
+              </span>
             </a>
             <p className="mt-4 text-sm leading-relaxed text-white/70">
               A multidisciplinary creative studio specializing in fashion design, 3D visualization,
@@ -161,7 +167,7 @@ function Footer() {
             <ul className="mt-4 space-y-4">
               <li>
                 <a
-                  href="tel:+919999999999"
+                  href="tel:+919599223568"
                   className="group flex items-start gap-3 text-sm text-white/70 transition-colors hover:text-white"
                 >
                   <div
@@ -170,12 +176,12 @@ function Footer() {
                   >
                     <Phone className="h-3.5 w-3.5" style={{ color: "#D4A574" }} />
                   </div>
-                  <span className="mt-1">+91 99999 99999</span>
+                  <span className="mt-1">+91 95992 23568</span>
                 </a>
               </li>
               <li>
                 <a
-                  href="mailto:hello@veragya.com"
+                  href="mailto:info@veragya.com"
                   className="group flex items-start gap-3 text-sm text-white/70 transition-colors hover:text-white"
                 >
                   <div
@@ -184,7 +190,7 @@ function Footer() {
                   >
                     <Mail className="h-3.5 w-3.5" style={{ color: "#D4A574" }} />
                   </div>
-                  <span className="mt-1">hello@veragya.com</span>
+                  <span className="mt-1">info@veragya.com</span>
                 </a>
               </li>
               <li>

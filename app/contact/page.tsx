@@ -11,7 +11,7 @@ export default function ContactPage() {
         <div className="flex flex-col items-center justify-center p-6 bg-card rounded-xl shadow-sm border border-card-border">
           <Mail className="h-12 w-12 text-primary mb-4" />
           <h2 className="text-h4 mb-2">Email</h2>
-          <p className="text-body text-muted-foreground">info@veragya.com (Placeholder)</p>
+          <p className="text-body text-muted-foreground">info@veragya.com</p>
         </div>
 
         {/* Phone Card */}
@@ -25,7 +25,7 @@ export default function ContactPage() {
         <div className="flex flex-col items-center justify-center p-6 bg-card rounded-xl shadow-sm border border-card-border">
           <MapPin className="h-12 w-12 text-primary mb-4" />
           <h2 className="text-h4 mb-2">Address</h2>
-          <p className="text-body text-muted-foreground">123 Business Rd, New Delhi, India (Placeholder)</p>
+          <p className="text-body text-muted-foreground">New Delhi, India</p>
         </div>
       </div>
 

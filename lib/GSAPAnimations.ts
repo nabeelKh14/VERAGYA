@@ -66,9 +66,9 @@ gsap.registerEffect({
     });
   },
   defaults: {
-    duration: 0.8,
+    duration: 1.2,
     yOffset: 50,
-    ease: "sine.out",
+    ease: "power3.out",
     delay: 0,
     stagger: 0,
   },
@@ -114,13 +114,13 @@ gsap.registerEffect({
     return triggers;
   },
   defaults: {
-    duration: 0.8,
+    duration: 1.2,
     yOffset: 50,
-    ease: "sine.out",
-    start: "top 90%",
+    ease: "power3.out",
+    start: "top 85%",
     once: true,
     markers: false,
-    delay: 0,
+    delay: 0.1,
   },
 });
 
@@ -170,14 +170,14 @@ gsap.registerEffect({
     return triggers;
   },
   defaults: {
-    duration: 0.7,
+    duration: 1.0,
     yOffset: 40,
-    ease: "sine.out",
-    start: "top 85%",
+    ease: "power3.out",
+    start: "top 80%",
     once: true,
     markers: false,
-    delay: 0,
-    stagger: 0.12,
+    delay: 0.1,
+    stagger: 0.15,
     childSelector: undefined,
   },
 });

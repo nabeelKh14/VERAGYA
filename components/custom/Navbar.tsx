@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { Search } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
@@ -8,7 +7,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 const navLinks = [
   { name: "Home", href: "/" },
-  { name: "Services", href: "/services" },
+  { name: "Services", href: "/#services" },
   { name: "About Us", href: "/about" },
   { name: "Blog", href: "/blog" },
   { name: "Contact Us", href: "/contact" },
@@ -97,19 +96,20 @@ function Navbar() {
             {/* Logo centered */}
             <Link
               href="/"
-              className="shrink-0 text-white transition-opacity hover:opacity-70 focus:outline-none"
+              className="flex items-center gap-3 shrink-0 text-white transition-opacity hover:opacity-70 focus:outline-none"
               aria-label="Veragya - Return to homepage"
             >
-              <div className="relative h-10 w-auto">
-                <Image
-                  src="/images/logo.png"
-                  alt="Veragya Logo"
-                  fill
-                  priority
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  className="object-contain"
-                />
-              </div>
+              <img
+                src="/images/logo.svg"
+                alt="Veragya Logo"
+                className="h-10 w-auto"
+              />
+              <span
+                className="text-2xl font-bold tracking-tight text-white"
+                style={{ fontFamily: "var(--font-heading)", fontStyle: "italic" }}
+              >
+                Veragya
+              </span>
             </Link>
 
             {/* Desktop nav links below logo */}
