@@ -142,7 +142,35 @@ export default function Home() {
       <HeroSection />
       <div className="w-full">
         <ProcessSection />
-        <ContactSection />
+      {/* Guide promo section — drives internal links + homepage citability */}
+      <section className="mx-auto max-w-5xl px-5 py-20 text-center">
+        <p className="text-xs font-semibold uppercase tracking-widest text-amber-600">Deep Dive Guide</p>
+        <h2 className="mt-3 text-3xl font-bold text-neutral-900 sm:text-4xl">
+          How CLO 3D Fashion Design Works
+        </h2>
+        <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-neutral-600">
+          A complete walkthrough of the CLO 3D workflow — from your initial design brief through
+          pattern drafting, virtual fitting, photorealistic rendering, and the final production tech
+          pack. We cover pricing per deliverable (garment renders from INR 8,500), typical turnaround
+          of 4 to 7 business days per style, the sampling cost reductions our clients achieve
+          averaging 60 percent across more than 200 styles delivered for over 40 brands, the file
+          formats your manufacturer receives (Gerber, Lectra, and Optitex pattern files plus an
+          Illustrator tech pack), and how to start your first 3D garment project with no upfront
+          software investment and no technical expertise required on your side. Whether you are an
+          independent designer launching your first collection or an established label looking to
+          compress your seasonal calendar, this guide explains exactly how CLO 3D transforms a
+          creative concept into graded, production-ready patterns with a clear and repeatable
+          pipeline that reduces both sampling waste and time-to-market.
+        </p>
+        <a
+          href="/guides/how-clo-3d-fashion-design-works"
+          className="group mt-6 inline-flex items-center gap-2 rounded-full bg-neutral-900 px-8 py-3 text-sm font-semibold text-white transition-all hover:bg-neutral-800"
+        >
+          Read the Guide
+          <span className="transition-transform group-hover:translate-x-0.5">→</span>
+        </a>
+      </section>
+      <ContactSection />
       </div>
       <section id="faq" className="mx-auto max-w-3xl px-5 py-20">
         <h2 className="text-3xl font-bold">Frequently Asked Questions</h2>

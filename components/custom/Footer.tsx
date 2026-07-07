@@ -4,6 +4,7 @@ import { ArrowUpRight, Instagram, Linkedin, Mail, MapPin, Phone, Twitter } from 
 
 const quickLinks = [
   { name: "Home", href: "/" },
+  { name: "Guides", href: "/guides/how-clo-3d-fashion-design-works" },
   { name: "About Us", href: "/about" },
   { name: "Services", href: "/services" },
   { name: "Blog", href: "/blog" },
