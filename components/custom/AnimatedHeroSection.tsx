@@ -108,6 +108,9 @@ export function AnimatedHeroSection({ post }: AnimatedHeroSectionProps) {
                 </span>
               </Suspense>
             </div>
+            <div className="flex items-center gap-2">
+              <span>By {post.metadata.author || "Ragini, Veragya Team"}</span>
+            </div>
           </div>
 
           {/* Title */}

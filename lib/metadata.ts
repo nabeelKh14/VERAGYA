@@ -67,6 +67,9 @@ export const siteConfig = {
   },
   verification: {
     google: "",
+    other: {
+      "msvalidate.01": "veragya-bing-msvalidate-placeholder",
+    },
   },
   alternates: {
     canonical: "https://veragya.com",
@@ -133,17 +136,30 @@ export const pageMetadata = {
     structuredData: {
       "@context": "https://schema.org",
       "@type": "Organization",
+      "@id": "https://veragya.com/#organization",
       name: "Veragya",
       description:
         "End-to-end CLO 3D fashion design services — garment renders, 2D patterns, 3D animations, and manufacturing-ready files.",
       url: "https://veragya.com",
       logo: "https://veragya.com/logo.png",
       foundingDate: "2024",
+      founder: {
+        "@type": "Person",
+        name: "Ragini",
+        jobTitle: "Founder & Creative Director",
+        credential: "Master's in Fashion and Textile Design",
+      },
       address: {
         "@type": "PostalAddress",
         addressCountry: "IN",
+        addressLocality: "New Delhi",
       },
-      sameAs: [],
+      sameAs: [
+        "https://instagram.com/veragya",
+        "https://www.linkedin.com/company/veragya",
+        "https://www.youtube.com/@veragya",
+        "https://twitter.com/veragya",
+      ],
       knowsAbout: [
         "CLO 3D Design",
         "Fashion Design",
@@ -338,6 +354,7 @@ export function generateBlogPostStructuredData(
   slug: string,
   author?: string
 ) {
+  const authorName = author || "Ragini, Veragya Team";
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -348,7 +365,14 @@ export function generateBlogPostStructuredData(
     url: `https://veragya.com/blog/${slug}`,
     author: {
       "@type": "Person",
-      name: author || "Veragya Team",
+      name: authorName,
+      ...(author
+        ? {
+            jobTitle: "Veragya Team",
+            credential: "Master's in Fashion and Textile Design",
+            worksFor: { "@id": "https://veragya.com/#organization" },
+          }
+        : {}),
     },
     publisher: {
       "@type": "Organization",

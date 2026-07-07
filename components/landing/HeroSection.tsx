@@ -14,8 +14,8 @@ const heroSlides = [
   {
     title: "Welcome to a More Sustainable Fashion",
     subtitle:
-      "Our services help reduce the wastage of sampling and the rising costs for brands and individuals alike, creating a more eco-conscious fashion future.",
-    cta: "Click here to know more",
+      "Veragya helps fashion brands cut physical sampling waste and cost through CLO 3D design. By simulating garments digitally before cloth is cut, our clients reduce sampling spend by an average of 60% while speeding approvals. It is a more eco-conscious, lower-waste path from concept to collection, proven across 200+ styles delivered for 40+ brands in eight countries.",
+    cta: "Explore our services",
     ctaHref: "/services",
     image: "/images/hero/hero-1.jpg",
     accent: "from-amber-500 to-yellow-300",
@@ -23,8 +23,8 @@ const heroSlides = [
   {
     title: "Crafted with Precision, Designed for Impact",
     subtitle:
-      "From concept to creation, we blend traditional craftsmanship with cutting-edge technology to deliver fashion solutions that resonate with your vision.",
-    cta: "Click here to know more",
+      "From concept to creation, Veragya blends traditional craftsmanship with CLO 3D technology to deliver production-ready fashion designs. Our pipeline covers research, 2D patterns, photorealistic 3D renders, and factory-ready tech packs built on Gerber, Lectra, and Optitex standards, giving brands a 95% first-round approval rate on samples.",
+    cta: "Start a project",
     ctaHref: "/#contact",
     image: "/images/hero/hero-2.webp",
     accent: "from-emerald-500 to-teal-300",
@@ -32,26 +32,26 @@ const heroSlides = [
   {
     title: "Where Innovation Meets Elegance",
     subtitle:
-      "Experience the perfect harmony of creativity and efficiency. Our expert team transforms your ideas into stunning, production-ready designs.",
-    cta: "Click here to know more",
-    ctaHref: "/services",
+      "Veragya unites creative direction with efficient digital workflow so your ideas become stunning, manufacturable designs without endless resamples. Using CLO 3D simulation and precise pattern engineering, we turn sketches into draped, fitted garments you can review virtually, shortening lead times and protecting both budget and creative vision.",
+    cta: "See the portfolio",
+    ctaHref: "/portfolio",
     image: "/images/hero/hero-3.jpg",
     accent: "from-purple-500 to-fuchsia-400",
   },
   {
     title: "Transform Your Fashion Vision Into Reality",
     subtitle:
-      "Professional design services that bridge the gap between creative concepts and market-ready products.",
-    cta: "Click here to know more",
-    ctaHref: "/portfolio",
+      "Veragya offers end-to-end fashion design services that bridge creative concepts and market-ready products. Whether you need a single tech pack or a full collection rendered in 3D, our remote-first studio serves brands worldwide with transparent pricing, clear deliverables, and fast turnaround across eight countries.",
+    cta: "View services",
+    ctaHref: "/services",
     image: "/images/hero/hero-4.webp",
     accent: "from-blue-500 to-cyan-300",
   },
   {
     title: "Expert Pattern Making & 3D Design",
     subtitle:
-      "Industry-leading expertise in garment construction, digital fitting, and production-ready technical specifications.",
-    cta: "Click here to know more",
+      "Veragya brings industry-leading expertise in garment construction, digital fitting, and production-ready technical specification. Patterns are graded for XS to 3XL and exported in Gerber- and Lectra-compatible formats, while CLO 3D fitting catches fit issues on screen before they become rejected samples, saving time and material.",
+    cta: "Learn about CLO 3D",
     ctaHref: "/services/clo-3d-design-rendering",
     image: "/images/hero/hero-5.jpg",
     accent: "from-rose-500 to-pink-300",
@@ -59,8 +59,8 @@ const heroSlides = [
   {
     title: "End-to-End Fashion Solutions",
     subtitle:
-      "From initial sketches to final production, we handle every step of your fashion project with precision and care.",
-    cta: "Click here to know more",
+      "From initial sketches to final production files, Veragya handles every step of your fashion project with precision and care. Concept research, 2D patterns, 3D rendering, tech packs, styling, and animation sit under one roof, so your collection stays coherent from first brief to shipped garment.",
+    cta: "Get in touch",
     ctaHref: "/#contact",
     image: "/images/hero/hero-6.png",
     accent: "from-orange-500 to-amber-300",

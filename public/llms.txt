@@ -1,0 +1,28 @@
+# Veragya
+
+> Veragya is a CLO 3D fashion design studio offering end-to-end garment development — 3D garment rendering, 2D pattern making, tech packs, and manufacturing-ready files for fashion brands worldwide.
+
+## Services
+- [Concept & Research](https://veragya.com/services/concept-research): Brand, market, and design research with mood boards and briefs.
+- [2D Pattern Development](https://veragya.com/services/2d-pattern-development): Graded production patterns compatible with Gerber, Lectra, and Optitex.
+- [CLO 3D Design & Rendering](https://veragya.com/services/clo-3d-design-rendering): Photorealistic 3D garment simulation, virtual fitting, and CLO 3D project files.
+- [Production Handoff](https://veragya.com/services/production-handoff): Illustrator tech packs with BOM, construction details, and graded production patterns.
+- [Styling](https://veragya.com/services/styling): Editorial, lookbook, and runway styling.
+- [Merchandising / Branding](https://veragya.com/services/merchandising-branding): Brand identity and visual merchandising systems.
+- [Animation](https://veragya.com/services/animation): Garment movement and fabric-behavior animation for pitches and social.
+- [Video Editing](https://veragya.com/services/video-editing): Fashion film and social media video editing.
+- [E-Invite](https://veragya.com/services/e-invite): Custom digital invitations and cards.
+- [Procreate](https://veragya.com/services/procreate): Digital fashion illustration and concept sketches.
+- [Learning Software](https://veragya.com/services/learning-software): CLO 3D and Adobe Illustrator training.
+- [Marketing](https://veragya.com/services/marketing): Social media strategy and campaign management.
+
+## Resources
+- [Blog](https://veragya.com/blog): CLO 3D fashion design insights and industry trends.
+- [Portfolio](https://veragya.com/portfolio): Recent fashion design projects and tech packs.
+- [About](https://veragya.com/about): Studio story, expertise, and team.
+- [Contact](https://veragya.com/#contact): Start a project with Veragya.
+
+## Pages
+- [Home](https://veragya.com): CLO 3D fashion design studio homepage.
+- [Services](https://veragya.com/services): Full list of fashion design services.
+- [Contact](https://veragya.com/#contact): Get in touch.

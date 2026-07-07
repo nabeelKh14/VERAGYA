@@ -39,7 +39,8 @@ export default async function Blog({
     post.metadata.title,
     post.metadata.summary,
     post.metadata.publishedAt,
-    slug
+    slug,
+    post.metadata.author
   );
 
   return (

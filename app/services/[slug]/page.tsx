@@ -37,6 +37,20 @@ export default function ServiceDetailPage() {
 
   return (
     <main id="main-content" className="min-h-screen bg-background">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://veragya.com" },
+              { "@type": "ListItem", position: 2, name: "Services", item: "https://veragya.com/services" },
+              { "@type": "ListItem", position: 3, name: service.title, item: `https://veragya.com/services/${service.id}` },
+            ],
+          }),
+        }}
+      />
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-neutral-950 px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <div className="absolute inset-0 opacity-20">
