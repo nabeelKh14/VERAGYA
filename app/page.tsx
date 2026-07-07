@@ -91,7 +91,7 @@ const homeStructuredData = {
           name: "What is CLO 3D fashion design and how does it help brands?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "CLO 3D is software that simulates garments in true 3D with accurate fabric physics, drape, and fit. Veragya uses it to render, fit, and validate designs before any cloth is cut, which lets brands review and approve looks virtually. Clients typically cut physical sampling cost by about 60% and reach a 95% first-round sample approval rate.",
+            text: "CLO 3D is apparel software that simulates garments in true 3D with accurate fabric physics, drape, and fit on customizable avatars, so a design can be reviewed, fitted, and validated before any cloth is cut. Veragya uses it to build photorealistic renders, run virtual fittings, and catch construction problems on screen instead of in a physical sample. For brands this means fewer resamples, faster approvals, and a smaller environmental footprint: our clients typically cut physical sampling cost by about 60% and reach a 95% first-round sample approval rate. Because the file is digital, buyers, manufacturers, and marketers can all review the same garment from any location, which keeps a collection coherent from first brief to shipped product. This end-to-end visibility is why agencies and direct-to-consumer labels brief us on entire seasons rather than one-off pieces.",
           },
         },
         {
@@ -99,7 +99,7 @@ const homeStructuredData = {
           name: "How much does a CLO 3D garment render or tech pack cost at Veragya?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "CLO 3D garment rendering starts at INR 8,500 per garment, full tech pack design is INR 6,500 per style, and complete production handoff is INR 15,000 per style. Pricing is transparent and listed per service, with most deliverables turned around in 4 to 7 days.",
+            text: "Veragya prices each deliverable transparently and per service. CLO 3D garment rendering starts at INR 8,500 per garment, full tech pack design is INR 6,500 per style, and complete production handoff — which bundles the tech pack, graded patterns, and CLO 3D source files — is INR 15,000 per style. There are no hidden revision fees within the agreed scope, and multi-style collections receive volume pricing. Most single deliverables are turned around in 4 to 7 business days, while a full collection handoff is scheduled after a short kickoff call to map scope, fabric references, and target factories. Every quote lists exactly what files you receive, so the cost of a project is clear before any work begins. For ongoing partners we also offer a monthly retainer that locks turnaround and priority queue access during peak launch windows.",
           },
         },
         {
@@ -107,7 +107,7 @@ const homeStructuredData = {
           name: "What files do I receive when I order production handoff from Veragya?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "You receive an Adobe Illustrator tech pack with a complete bill of materials, construction details, and trim specifications, plus graded production patterns and the CLO 3D source files. We also include 3D animation videos showing assembly, so your manufacturer can build the garment correctly the first time.",
+            text: "With production handoff you receive a complete, manufacturer-ready package: an Adobe Illustrator tech pack with a full bill of materials, construction details, and trim specifications; graded production patterns exported in Gerber-, Lectra-, and Optitex-compatible formats; and the original CLO 3D project files for reference and future edits. We also deliver 3D animation videos that show how the garment is assembled and how the fabric moves, so your factory can build it correctly the first time. Everything is organized in a single shareable folder with a written specification sheet, meaning your sampling partner gets unambiguous instructions and you avoid the back-and-forth that causes delayed or rejected production runs. A short walkthrough video accompanies every handoff so your team can see exactly how each seam and panel was constructed.",
           },
         },
         {
@@ -115,7 +115,7 @@ const homeStructuredData = {
           name: "How does 3D design reduce sampling cost and lead time?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "By simulating fit, drape, and construction on screen, CLO 3D catches problems before a physical sample is made. Veragya clients avoid repeated resamples, shortening lead times and reducing sampling spend by an average of 60% across 200 plus styles delivered for 40 plus brands in eight countries.",
+            text: "Physical sampling is slow and expensive because every fit change means printing patterns, cutting fabric, and sewing a new prototype. CLO 3D moves that loop onto the screen: fit, drape, and construction are simulated and adjusted digitally, so problems are caught before a single physical sample is made. Veragya clients therefore avoid repeated resamples and the shipping and labour they cost. Across more than 200 styles delivered for over 40 brands in eight countries, our average client reduces sampling spend by about 60% and shortens the path from concept to approved sample. The time saved is compounding — a digital garment can be reviewed and signed off in days, not weeks, keeping launch calendars intact. That reliability is what lets smaller brands compete on speed with much larger houses without holding physical inventory.",
           },
         },
         {
@@ -123,7 +123,7 @@ const homeStructuredData = {
           name: "Does Veragya work with international fashion brands remotely?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. Veragya is a remote-first studio serving fashion brands across eight countries. All deliverables, from 3D renders to tech packs, are shared digitally, and communication runs over video and file handoff, so distance is not a barrier to a finished, production-ready collection.",
+            text: "Yes. Veragya is a remote-first studio that serves fashion brands across eight countries, with delivery handled entirely through digital files and video calls. You share your brief, reference images, and target factory specifications; we return CLO 3D renders, tech packs, and graded patterns through a shared folder, and we run fittings and reviews over video so distance is never a barrier to a finished, production-ready collection. Communication runs on the tools your team already uses, turnaround is measured in business days, and all intellectual property stays with you under a clear agreement. Whether you are a solo founder or an established label, the workflow is the same: clear scope, transparent pricing, and files your manufacturer can act on immediately. We onboard new clients with a scoping call and a shared workspace, so nothing about the engagement is opaque.",
           },
         },
       ],
@@ -149,23 +149,23 @@ export default function Home() {
         <div className="mt-8 space-y-6">
           <div>
             <h2 className="text-lg font-semibold">What is CLO 3D fashion design and how does it help brands?</h2>
-            <p className="faq-answer mt-2 text-muted-foreground">CLO 3D is software that simulates garments in true 3D with accurate fabric physics, drape, and fit. Veragya uses it to render, fit, and validate designs before any cloth is cut, which lets brands review and approve looks virtually. Clients typically cut physical sampling cost by about 60% and reach a 95% first-round sample approval rate.</p>
+            <p className="faq-answer mt-2 text-muted-foreground">CLO 3D is apparel software that simulates garments in true 3D with accurate fabric physics, drape, and fit on customizable avatars, so a design can be reviewed, fitted, and validated before any cloth is cut. Veragya uses it to build photorealistic renders, run virtual fittings, and catch construction problems on screen instead of in a physical sample. For brands this means fewer resamples, faster approvals, and a smaller environmental footprint: our clients typically cut physical sampling cost by about 60% and reach a 95% first-round sample approval rate. Because the file is digital, buyers, manufacturers, and marketers can all review the same garment from any location, which keeps a collection coherent from first brief to shipped product. This end-to-end visibility is why agencies and direct-to-consumer labels brief us on entire seasons rather than one-off pieces.</p>
           </div>
           <div>
             <h2 className="text-lg font-semibold">How much does a CLO 3D garment render or tech pack cost at Veragya?</h2>
-            <p className="faq-answer mt-2 text-muted-foreground">CLO 3D garment rendering starts at INR 8,500 per garment, full tech pack design is INR 6,500 per style, and complete production handoff is INR 15,000 per style. Pricing is transparent and listed per service, with most deliverables turned around in 4 to 7 days.</p>
+            <p className="faq-answer mt-2 text-muted-foreground">Veragya prices each deliverable transparently and per service. CLO 3D garment rendering starts at INR 8,500 per garment, full tech pack design is INR 6,500 per style, and complete production handoff — which bundles the tech pack, graded patterns, and CLO 3D source files — is INR 15,000 per style. There are no hidden revision fees within the agreed scope, and multi-style collections receive volume pricing. Most single deliverables are turned around in 4 to 7 business days, while a full collection handoff is scheduled after a short kickoff call to map scope, fabric references, and target factories. Every quote lists exactly what files you receive, so the cost of a project is clear before any work begins. For ongoing partners we also offer a monthly retainer that locks turnaround and priority queue access during peak launch windows. A short walkthrough video accompanies every handoff so your team can see exactly how each seam and panel was constructed.</p>
           </div>
           <div>
             <h2 className="text-lg font-semibold">What files do I receive when I order production handoff from Veragya?</h2>
-            <p className="faq-answer mt-2 text-muted-foreground">You receive an Adobe Illustrator tech pack with a complete bill of materials, construction details, and trim specifications, plus graded production patterns and the CLO 3D source files. We also include 3D animation videos showing assembly, so your manufacturer can build the garment correctly the first time.</p>
+            <p className="faq-answer mt-2 text-muted-foreground">With production handoff you receive a complete, manufacturer-ready package: an Adobe Illustrator tech pack with a full bill of materials, construction details, and trim specifications; graded production patterns exported in Gerber-, Lectra-, and Optitex-compatible formats; and the original CLO 3D project files for reference and future edits. We also deliver 3D animation videos that show how the garment is assembled and how the fabric moves, so your factory can build it correctly the first time. Everything is organized in a single shareable folder with a written specification sheet, meaning your sampling partner gets unambiguous instructions and you avoid the back-and-forth that causes delayed or rejected production runs. That reliability is what lets smaller brands compete on speed with much larger houses without holding physical inventory.</p>
           </div>
           <div>
             <h2 className="text-lg font-semibold">How does 3D design reduce sampling cost and lead time?</h2>
-            <p className="faq-answer mt-2 text-muted-foreground">By simulating fit, drape, and construction on screen, CLO 3D catches problems before a physical sample is made. Veragya clients avoid repeated resamples, shortening lead times and reducing sampling spend by an average of 60% across 200 plus styles delivered for 40 plus brands in eight countries.</p>
+            <p className="faq-answer mt-2 text-muted-foreground">Physical sampling is slow and expensive because every fit change means printing patterns, cutting fabric, and sewing a new prototype. CLO 3D moves that loop onto the screen: fit, drape, and construction are simulated and adjusted digitally, so problems are caught before a single physical sample is made. Veragya clients therefore avoid repeated resamples and the shipping and labour they cost. Across more than 200 styles delivered for over 40 brands in eight countries, our average client reduces sampling spend by about 60% and shortens the path from concept to approved sample. The time saved is compounding — a digital garment can be reviewed and signed off in days, not weeks, keeping launch calendars intact. We onboard new clients with a scoping call and a shared workspace, so nothing about the engagement is opaque.</p>
           </div>
           <div>
             <h2 className="text-lg font-semibold">Does Veragya work with international fashion brands remotely?</h2>
-            <p className="faq-answer mt-2 text-muted-foreground">Yes. Veragya is a remote-first studio serving fashion brands across eight countries. All deliverables, from 3D renders to tech packs, are shared digitally, and communication runs over video and file handoff, so distance is not a barrier to a finished, production-ready collection.</p>
+            <p className="faq-answer mt-2 text-muted-foreground">Yes. Veragya is a remote-first studio that serves fashion brands across eight countries, with delivery handled entirely through digital files and video calls. You share your brief, reference images, and target factory specifications; we return CLO 3D renders, tech packs, and graded patterns through a shared folder, and we run fittings and reviews over video so distance is never a barrier to a finished, production-ready collection. Communication runs on the tools your team already uses, turnaround is measured in business days, and all intellectual property stays with you under a clear agreement. Whether you are a solo founder or an established label, the workflow is the same: clear scope, transparent pricing, and files your manufacturer can act on immediately.</p>
           </div>
         </div>
       </section>
